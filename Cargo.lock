@@ -13,7 +13,7 @@ dependencies = [
 
 [[package]]
 name = "aws-ip-ranges"
-version = "0.2680.0"
+version = "0.2681.0"
 dependencies = [
  "serde",
  "serde_json",
